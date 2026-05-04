@@ -1,3 +1,85 @@
+# 🚚 Online Delivery System - Frontend
+
+A modern delivery management system built using React (Vite).
+
+---
+
+## 🌐 Live Demo
+
+👉 https://online-delivery-app.vercel.app/
+
+---
+
+## 🔥 Features
+
+* 👤 Multi-role system (Customer / Delivery / Admin)
+* 📦 Create and manage orders
+* 🚚 Track delivery in real-time
+* ⭐ Feedback & rating system
+* 🚗 Vehicle management for delivery agents
+
+---
+
+## 🛠️ Tech Stack
+
+* React (Vite)
+* JavaScript (ES6+)
+* CSS
+* REST API
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file:
+
+```
+VITE_MAPBOX_TOKEN=your_token_here
+```
+
+---
+
+## 📦 Installation
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 🧠 Project Structure
+
+```
+src/
+ ├── components/
+ ├── pages/
+ ├── assets/
+ └── utils/
+```
+
+---
+
+## 🔗 Backend Repository
+
+👉 https://github.com/amx2ahmed/online-delivery-backend
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots here later)
+
+---
+
+## 👨‍💻 Author
+
+Ahmed
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
